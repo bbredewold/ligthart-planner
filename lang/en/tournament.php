@@ -39,6 +39,12 @@ return [
     'field.team_assignment' => 'Team Assignment',
     'field.number_of_pools' => 'Number of Pools',
     'field.source_tournament' => 'Source Tournament',
+    'field.match_number' => 'No.',
+    'field.pool' => 'Pool',
+    'field.home_team' => 'Home',
+    'field.away_team' => 'Away',
+    'field.court' => 'Court',
+    'field.scheduled_at' => 'Time',
 
     // Pages
     'page.overview' => 'Overview',
@@ -47,6 +53,7 @@ return [
     'page.courts' => 'Courts',
     'page.teams' => 'Teams',
     'page.pools' => 'Pools',
+    'page.schedule' => 'Schedule',
 
     // Actions
     'action.add_level' => 'Add Level',
@@ -57,11 +64,15 @@ return [
     'action.generate_pools' => 'Generate Pools',
     'action.assign_teams' => 'Assign Teams',
     'action.generate_matches' => 'Generate Matches',
+    'action.generate_schedule' => 'Generate Schedule',
+    'action.clear_schedule' => 'Clear Schedule',
 
     // Modal descriptions
     'modal.generate_pools' => 'This will remove existing pools and their matches.',
     'modal.assign_teams' => 'Teams will be distributed across pools via snake-draft, balanced by level.',
     'modal.generate_matches' => 'This will generate round-robin matches for all pools. Existing pool matches will be removed.',
+    'modal.generate_schedule' => 'This will schedule all matches across available courts and time slots. Existing scheduling will be overwritten.',
+    'modal.clear_schedule' => 'This will clear the schedule of all scheduled matches (time and court). Matches that are in progress or completed will not be affected.',
 
     // Notifications
     'notification.pools_created' => ':count pools created',
@@ -69,6 +80,10 @@ return [
     'notification.matches_created' => ':count matches created',
     'notification.max_teams_reached' => 'Maximum number of teams reached',
     'notification.max_teams_body' => 'This tournament has a maximum of :max teams.',
+    'notification.schedule_created' => ':count matches scheduled',
+    'notification.schedule_cleared' => 'Schedule cleared',
+    'notification.no_courts' => 'No courts configured',
+    'notification.no_matches' => 'No matches to schedule',
 
     // Auto-generated name
     'auto_name_prefix' => 'Tournament of ',
@@ -95,4 +110,10 @@ return [
     'match_round.semi_final' => 'Semi Final',
     'match_round.third_place' => 'Third Place',
     'match_round.grand_final' => 'Final',
+
+    // Validation (schedule)
+    'validation.unscheduled_matches' => ':count matches are not scheduled',
+    'validation.double_booking' => 'Double booking on :court at :time',
+    'validation.back_to_back' => ':team plays back-to-back at :time',
+    'validation.invalid_court' => 'Court :court does not belong to this tournament',
 ];

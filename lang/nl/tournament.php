@@ -39,6 +39,12 @@ return [
     'field.team_assignment' => 'Team Indeling',
     'field.number_of_pools' => 'Aantal Poules',
     'field.source_tournament' => 'Bron Toernooi',
+    'field.match_number' => 'Nr.',
+    'field.pool' => 'Poule',
+    'field.home_team' => 'Thuis',
+    'field.away_team' => 'Uit',
+    'field.court' => 'Veld',
+    'field.scheduled_at' => 'Tijdstip',
 
     // Pages
     'page.overview' => 'Overzicht',
@@ -47,6 +53,7 @@ return [
     'page.courts' => 'Velden',
     'page.teams' => 'Teams',
     'page.pools' => 'Poules',
+    'page.schedule' => 'Schema',
 
     // Actions
     'action.add_level' => 'Niveau Toevoegen',
@@ -57,11 +64,15 @@ return [
     'action.generate_pools' => 'Genereer Poules',
     'action.assign_teams' => 'Verdeel Teams',
     'action.generate_matches' => 'Genereer Wedstrijden',
+    'action.generate_schedule' => 'Genereer Schema',
+    'action.clear_schedule' => 'Wis Schema',
 
     // Modal descriptions
     'modal.generate_pools' => 'Dit verwijdert bestaande poules en hun wedstrijden.',
     'modal.assign_teams' => 'Teams worden via snake-draft verdeeld over de poules, gebalanceerd op niveau.',
     'modal.generate_matches' => 'Dit genereert round-robin wedstrijden voor alle poules. Bestaande poulewedstrijden worden verwijderd.',
+    'modal.generate_schedule' => 'Dit plant alle wedstrijden in op beschikbare velden en tijdslots. Bestaande planning wordt overschreven.',
+    'modal.clear_schedule' => 'Dit wist de planning van alle geplande wedstrijden (tijdstip en veld). Wedstrijden die al bezig of afgerond zijn worden niet gewijzigd.',
 
     // Notifications
     'notification.pools_created' => ':count poules aangemaakt',
@@ -69,6 +80,10 @@ return [
     'notification.matches_created' => ':count wedstrijden aangemaakt',
     'notification.max_teams_reached' => 'Maximum aantal teams bereikt',
     'notification.max_teams_body' => 'Dit toernooi heeft een maximum van :max teams.',
+    'notification.schedule_created' => ':count wedstrijden ingepland',
+    'notification.schedule_cleared' => 'Schema gewist',
+    'notification.no_courts' => 'Geen velden geconfigureerd',
+    'notification.no_matches' => 'Geen wedstrijden om in te plannen',
 
     // Auto-generated name
     'auto_name_prefix' => 'Toernooi van ',
@@ -95,4 +110,10 @@ return [
     'match_round.semi_final' => 'Halve Finale',
     'match_round.third_place' => 'Troostfinale',
     'match_round.grand_final' => 'Finale',
+
+    // Validation (schedule)
+    'validation.unscheduled_matches' => ':count wedstrijden zijn niet ingepland',
+    'validation.double_booking' => 'Dubbele boeking op :court om :time',
+    'validation.back_to_back' => ':team speelt back-to-back om :time',
+    'validation.invalid_court' => 'Veld :court hoort niet bij dit toernooi',
 ];

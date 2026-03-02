@@ -8,6 +8,7 @@ use App\Filament\Resources\Tournaments\Pages\ListTournaments;
 use App\Filament\Resources\Tournaments\Pages\ManageTournamentCourts;
 use App\Filament\Resources\Tournaments\Pages\ManageTournamentLevels;
 use App\Filament\Resources\Tournaments\Pages\ManageTournamentPools;
+use App\Filament\Resources\Tournaments\Pages\ManageTournamentSchedule;
 use App\Filament\Resources\Tournaments\Pages\ManageTournamentTeams;
 use App\Filament\Resources\Tournaments\Pages\ViewTournament;
 use App\Filament\Resources\Tournaments\Schemas\TournamentForm;
@@ -74,6 +75,7 @@ class TournamentResource extends Resource
             ManageTournamentCourts::class,
             ManageTournamentTeams::class,
             ManageTournamentPools::class,
+            ManageTournamentSchedule::class,
         ]);
     }
 
@@ -93,6 +95,7 @@ class TournamentResource extends Resource
             'courts' => ManageTournamentCourts::route('/{record}/courts'),
             'teams' => ManageTournamentTeams::route('/{record}/teams'),
             'pools' => ManageTournamentPools::route('/{record}/pools'),
+            'schedule' => ManageTournamentSchedule::route('/{record}/schedule'),
         ];
     }
 }
