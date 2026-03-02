@@ -28,6 +28,7 @@ class BeheerPanelProvider extends PanelProvider
             ->id('beheer')
             ->path('beheer')
             ->login()
+            ->topNavigation()
             ->colors([
                 'primary' => Color::Amber,
             ])

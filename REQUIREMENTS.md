@@ -7,9 +7,10 @@ Digitaliseren van het handmatige proces voor het plannen van volleybaltoernooien
 ## Kernfunctionaliteit
 
 ### Toernooi Beheer
-- Beheerder maakt toernooi aan via Filament admin panel (`/beheer`)
+- Beheerder maakt toernooi aan via Filament admin panel (`/beheer`) met top navigatie
+- Nieuw toernooi: datum is het primaire veld, naam wordt automatisch ingevuld als "Toernooi van [dd-mm-jjjj]"
 - Toernooi heeft: naam, datum, tijdstip, max aantal teams, notitieveld
-- Wedstrijdinstellingen: wedstrijdduur, pauzetijd, aantal teams door per poule
+- Wedstrijdinstellingen: wedstrijdduur, pauzetijd, aantal teams door per poule (standaard: 1)
 
 ### Niveaus
 - Vrij in te stellen per toernooi (bijv. A/B/C, Recreant/Competitie)
